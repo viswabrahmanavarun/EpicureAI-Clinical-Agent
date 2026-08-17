@@ -1,0 +1,23 @@
+# Acute Pancreatitis
+Diagnosis requires 2 of 3: abdominal pain, serum amylase or lipase >3x upper limit of normal, characteristic findings on imaging. Treatment: Aggressive fluid resuscitation, pain control, early enteral nutrition.
+
+# Diabetes Mellitus Type 2
+Diagnosis: Fasting plasma glucose >= 126 mg/dL or A1C >= 6.5%. First-line therapy: Metformin and lifestyle modifications. Monitor for cardiovascular risk factors.
+
+# Hypertension
+Diagnosis: BP >= 130/80 mmHg. Initial treatment: Thiazide diuretics, CCBs, ACE inhibitors, or ARBs. Target BP < 130/80 mmHg for most adults.
+
+# Asthma
+Diagnosis based on history of respiratory symptoms and evidence of variable expiratory airflow limitation. Reliever medication: ICS-Formoterol or SABA. Controller medication: Inhaled corticosteroids.
+
+# Community-Acquired Pneumonia
+Typical symptoms: cough, fever, sputum production, pleuritic chest pain. Diagnosis: Infiltrate on chest X-ray. Empiric outpatient treatment: Amoxicillin, Doxycycline, or Macrolide.
+
+# Appendicitis
+Classic presentation: Periumbilical pain migrating to right lower quadrant, anorexia, nausea, fever. Diagnosis: Clinical evaluation and ultrasound or CT scan. Treatment: Appendectomy, perioperative antibiotics.
+
+# Hyperlipidemia
+Screening with lipid panel. Statin therapy recommended for primary prevention in individuals with LDL >= 190 mg/dL, diabetes, or high 10-year ASCVD risk.
+
+# Hypothyroidism
+Elevated TSH and low free T4. Symptoms: fatigue, weight gain, cold intolerance. Treatment: Levothyroxine replacement therapy. Monitor TSH levels every 6-8 weeks until euthyroid.
