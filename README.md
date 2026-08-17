@@ -2,6 +2,12 @@
 
 An end-to-end multi-agent AI pipeline designed to safely process clinical documents, retrieve grounded medical guidelines, and prevent AI hallucinations using specialized guardrails.
 
+## Screenshots
+<p align="center">
+  <img src="screenshorts/Reports1.png" width="45%" alt="Dashboard Screenshot 1" />
+  <img src="screenshorts/Reports2.png" width="45%" alt="Dashboard Screenshot 2" />
+</p>
+
 ## Architecture
 
 This project is built using a modern AI engineering stack:
