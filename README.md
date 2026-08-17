@@ -13,12 +13,12 @@ An end-to-end multi-agent AI pipeline designed to safely process clinical docume
 This project is built using a modern AI engineering stack:
 - **Backend**: FastAPI & Python
 - **Orchestration**: LangGraph (Multi-Agent State Machine)
-- **AI Models**: Google Gemini 3.6 Flash
+- **AI Models**: Google Gemini Flash
 - **RAG System**: Local HuggingFace Embeddings (`all-MiniLM-L6-v2`) & FAISS Vector Store
 - **Frontend**: React (Vite) & Vanilla CSS
 
 ## The Multi-Agent Pipeline
-Instead of relying on a single LLM prompt, this system orchestrates 5 specialized AI agents:
+Instead of relying on a single LLM prompt, this system orchestrates 6 specialized AI agents:
 1. **Parser Agent**: Extracts raw text from patient PDFs.
 2. **Validation Agent**: Extracts key clinical variables (Age, Symptoms) and flags missing data.
 3. **Retrieval Agent (RAG)**: Dynamically fetches relevant medical guidelines based on patient symptoms.
