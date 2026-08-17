@@ -17,7 +17,8 @@ function App() {
     formData.append('file', file);
 
     try {
-      const response = await fetch('/api/process-document', {
+      const apiUrl = import.meta.env.VITE_API_URL || '';
+      const response = await fetch(`${apiUrl}/api/process-document`, {
         method: 'POST',
         body: formData,
       });
